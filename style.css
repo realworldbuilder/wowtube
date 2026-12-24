@@ -126,3 +126,4 @@ kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-
 .row { scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 .row::-webkit-scrollbar { height: 6px; }
 .row::-webkit-scrollbar-thumb { background: var(--line); border-radius: 3px; }
+@media (max-width: 760px) { .shelf-head .note { display: none; } }

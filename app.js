@@ -81,7 +81,7 @@ function home() {
   const fresh = (l) => l.filter((v) => !seen.has(v.id));
 
   let html = `<h1>The videos WoW players keep sending each other</h1>
-    <p class="sub">${fmtNum(META.videos)} videos that people on the official Blizzard forums recommended again and again, ${esc(META.first_year)}–${esc(META.last_year)}, with what they said about each. Hover a video to see why it's here.</p>`;
+    <p class="sub">${fmtNum(META.videos)} videos that people on the official Blizzard forums recommended again and again, ${esc(META.first_year)}–${esc(META.last_year)}, with what they said about each. Open one to read what players said.</p>`;
 
   const w = taste();
   const likes = liked();
