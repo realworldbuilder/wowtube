@@ -1,6 +1,6 @@
 {
- "built": "2026-12-24 10:13",
- "videos": 176,
+ "built": "2026-12-24 14:23",
+ "videos": 930,
  "posts": 125884,
  "first_year": "2018",
  "last_year": "2026",
@@ -14,49 +14,49 @@
       "id": "new-players",
       "name": "New and returning players",
       "desc": "beginner guides, how to start, what to do first, returning player catch-up, basics of questing, UI, keybinds, game explainers for newcomers",
-      "count": 1
+      "count": 39
      },
      {
       "id": "class-guides",
       "name": "Class and spec guides",
       "desc": "class guides, spec guides, rotations, talents, builds, stat priority, how to play a class, tanking, healing, dps fundamentals",
-      "count": 6
+      "count": 108
      },
      {
       "id": "leveling",
       "name": "Leveling and questing",
       "desc": "leveling guides, speed leveling, routes, questing tips, XP, grinding spots, hardcore leveling",
-      "count": 0
+      "count": 16
      },
      {
       "id": "dungeons-raids",
       "name": "Dungeons and raids",
       "desc": "dungeon guides, raid boss guides, strategy, mythic plus, tactics, encounter explanations, raid leading",
-      "count": 3
+      "count": 79
      },
      {
       "id": "pvp-guides",
       "name": "PvP know-how",
       "desc": "arena guides, battleground tactics, world PvP tips, duel guides, PvP class matchups, rating climbs",
-      "count": 8
+      "count": 86
      },
      {
       "id": "gold-professions",
       "name": "Gold, professions and economy",
       "desc": "gold making, auction house, farming, professions, crafting, economy",
-      "count": 1
+      "count": 4
      },
      {
       "id": "addons-ui",
       "name": "Addons, UI and macros",
       "desc": "addon setups, UI layouts, WeakAuras, macros, settings, keybinds, interface customisation",
-      "count": 1
+      "count": 27
      },
      {
       "id": "collecting",
       "name": "Mounts, transmog and collecting",
       "desc": "mount guides, transmog, pets, achievements, rare spawns, collections, housing",
-      "count": 2
+      "count": 44
      }
     ]
    },
@@ -68,19 +68,19 @@
       "id": "lore",
       "name": "Lore explained",
       "desc": "lore videos, Warcraft history explained, character backstories, timelines, theories, Know Your Lore style explainers",
-      "count": 60
+      "count": 238
      },
      {
       "id": "cinematics",
       "name": "Cinematics and trailers",
       "desc": "official cinematics, expansion trailers, in-game cutscenes, animated shorts, opening movies",
-      "count": 66
+      "count": 186
      },
      {
       "id": "quests-story",
       "name": "Quests and in-game stories",
       "desc": "memorable quest lines, in-game story walkthroughs, zone stories, NPC stories, quest text read aloud",
-      "count": 13
+      "count": 71
      }
     ]
    },
@@ -92,25 +92,25 @@
       "id": "documentaries",
       "name": "Documentaries and retrospectives",
       "desc": "documentaries, history of World of Warcraft, retrospectives, expansion reviews, video essays, analysis of game design",
-      "count": 7
+      "count": 26
      },
      {
       "id": "developers",
       "name": "Developers and BlizzCon",
       "desc": "developer interviews, GDC talks, BlizzCon panels, Q&A, postmortems, designers talking about the game",
-      "count": 36
+      "count": 97
      },
      {
       "id": "community-news",
       "name": "Community, news and drama",
       "desc": "news, community events, drama, server events, controversies, announcements, reaction videos, discussion videos",
-      "count": 31
+      "count": 188
      },
      {
       "id": "classic-era",
       "name": "Classic and the old days",
       "desc": "vanilla nostalgia, Classic launch, original 2004 era footage, private server history, Nostalrius, old-school WoW",
-      "count": 27
+      "count": 133
      }
     ]
    },
@@ -122,37 +122,37 @@
       "id": "pvp-movies",
       "name": "PvP movies",
       "desc": "PvP movies, rogue and warrior movies, montages, arena highlight films, world PvP videos, famous PvP players",
-      "count": 6
+      "count": 50
      },
      {
       "id": "machinima",
       "name": "Machinima and fan films",
       "desc": "machinima, fan films, animations, music videos made in WoW, storytelling made by players",
-      "count": 22
+      "count": 75
      },
      {
       "id": "comedy",
       "name": "Comedy and memes",
       "desc": "funny videos, parodies, memes, Leeroy Jenkins, comedy sketches, fails, songs about WoW, satire",
-      "count": 47
+      "count": 154
      },
      {
       "id": "raid-kills",
       "name": "Raid kills and world firsts",
       "desc": "world first kills, race to world first, guild raid kill videos, famous wipes, hardcore deaths",
-      "count": 0
+      "count": 8
      },
      {
       "id": "music",
       "name": "Music and soundtrack",
       "desc": "soundtrack, zone music, ambient music, covers, orchestra, metal covers, music made by fans",
-      "count": 9
+      "count": 95
      },
      {
       "id": "creators-streams",
       "name": "Streamers and creator moments",
       "desc": "streamer highlights, creator videos, challenge runs, iron man, solo self found, livestream moments, vlogs",
-      "count": 5
+      "count": 52
      }
     ]
    }
